@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Builder Sanctuary | Semi-RPG Server</title>
+<meta name="description" content="Builder Sanctuary, a semi-RPG server for people who love building. Crossplay and cracked players welcome.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#6c2cf5;--l:#a877f0;--m:#b9b3c9;--card:#1b1530}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#05030a;color:#fff;line-height:1.6}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+a{color:inherit;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:700;letter-spacing:2px}
+.links{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
+.links a:hover{color:var(--l)}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--p),var(--l));padding:10px 26px;border-radius:6px;font-size:14px;border:0;color:#fff;cursor:pointer;font-family:inherit}
+header{background:radial-gradient(circle at 50% 25%,#35186b,transparent 70%)}
+.hero,.split{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero{padding:40px 0 70px}
+h1{font-size:clamp(40px,8vw,70px);line-height:1.1}
+h1 span,h2 span{color:var(--l)}
+.lead{color:var(--m);margin:18px 0 26px}
+.poster{width:100%;max-width:380px;justify-self:center;border-radius:14px;box-shadow:0 0 60px #6c2cf588;height:auto}
+section{padding:60px 0;scroll-margin-top:10px}
+h2{font-size:clamp(28px,5vw,40px);text-align:center;margin-bottom:28px}
+.lore{max-width:680px;margin:auto;text-align:center;color:var(--m)}
+.lore p{margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.features{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border-radius:10px;padding:22px;text-align:center}
+.card ul{list-style:none;color:var(--m);font-size:14px;margin-top:8px}
+.icon{font-size:30px}
+.pack{padding:12px 12px 20px}
+.zoom{border:0;background:none;width:100%;cursor:zoom-in}
+.pack img{width:100%;height:auto;border-radius:6px;display:block}
+.pack h4{margin-top:10px;font-size:15px}
+.price{font-size:24px;font-weight:700;color:var(--l);margin-bottom:8px}
+.price small{font-size:12px;color:var(--m);font-weight:400}
+.center{text-align:center}
+code{display:inline-block;background:var(--card);padding:10px 18px;border-radius:6px;margin:6px;font-size:16px}
+dialog{margin:auto;border:0;padding:0;background:none;max-width:94vw;max-height:94vh}
+dialog img{display:block;max-width:94vw;max-height:90vh}
+dialog::backdrop{background:#000d}
+footer{background:linear-gradient(transparent,#35186b);text-align:center;padding:50px 20px 24px;font-size:12px;color:var(--m)}
+@media(max-width:760px){.hero,.features{grid-template-columns:1fr}.hero{text-align:center}}
+@media(max-width:420px){nav{justify-content:center}.logo{width:100%;text-align:center}.links{width:100%;justify-content:space-between;gap:8px;font-size:12px;white-space:nowrap}nav>.btn{display:none}}
+@media(orientation:landscape) and (max-height:500px){.poster{width:auto;max-width:100%;max-height:85vh}.hero{padding:10px 0 30px}h1{font-size:40px}.lead{margin:10px 0 14px}}
+</style></head><body>
+<header><div class="wrap">
+<nav><a class="logo" href="#home">BUILDER SANCTUARY</a>
+<div class="links"><a href="#home">Home</a><a href="#lore">Our Story</a><a href="#features">Features</a><a href="#shop">Shop</a></div>
+<a class="btn" href="#join">Join Now</a></nav>
+<div class="hero" id="home"><div>
+<h1>Builder <span>Sanctuary</span></h1>
+<p class="lead">A semi-RPG server for people who love to build. Season 4 is our comeback.<br>Crossplay and cracked players are welcome.</p>
+<a class="btn" href="#join">Join the Server</a></div>
+<img class="poster" src="images/sanctuary.jpg" alt="Builders Sanctuary Semi-RPG Season 4" width="512" height="768"></div>
+</div></header>
+<main class="wrap">
+<section id="lore"><h2>Our <span>Story</span></h2><div class="lore">
+<p>Years ago, a few builders lit their first lanterns and made a home. It was a quiet place where no build was too big and no idea too strange. They called it the Sanctuary.</p>
+<p>Then the world went still. The paths grew over, the fires went cold and the half-finished towers waited.</p>
+<p>But a builder never forgets an unfinished wall. Now the lanterns are lit again. The Sanctuary has returned, with new lands to explore, new foes to face and room for every dream you want to build. Welcome home.</p>
+</div></section>
+<section id="features"><h2>Server <span>Features</span></h2><div class="grid features"><div class="card"><div class="icon">🎁</div><h4>Angel Chest</h4><ul><li>Angel Chest</li></ul></div><div class="card"><div class="icon">🏰</div><h4>World</h4><ul><li>Better structures</li><li>Custom biomes</li></ul></div><div class="card"><div class="icon">⚔️</div><h4>Adventure</h4><ul><li>EliteMobs</li><li>BetterPets</li></ul></div><div class="card"><div class="icon">🧭</div><h4>Travel and Land</h4><ul><li>TP and RTP</li><li>Set home</li><li>Land claim</li></ul></div><div class="card"><div class="icon">✨</div><h4>Custom Items</h4><ul><li>Cosmetics</li></ul></div><div class="card"><div class="icon">💰</div><h4>Economy</h4><ul><li>Auction house</li><li>Shop</li></ul></div></div><p class="center lead">...and more!</p></section>
+<section id="shop"><h2>Cosmetic <span>Shop</span></h2><div class="grid"><article class="card pack"><button class="zoom" data-src="images/voidfang.jpg" aria-label="View Voidfang Paragon"><img src="images/voidfang.jpg" alt="Voidfang Paragon pack preview" loading="lazy" width="900" height="900"></button><h4>Voidfang Paragon</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/dreadwyrm.jpg" aria-label="View Dreadwyrm Sovereign (Emerald)"><img src="images/dreadwyrm.jpg" alt="Dreadwyrm Sovereign (Emerald) pack preview" loading="lazy" width="900" height="900"></button><h4>Dreadwyrm Sovereign (Emerald)</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/moonveil.jpg" aria-label="View Moonveil Fairy"><img src="images/moonveil.jpg" alt="Moonveil Fairy pack preview" loading="lazy" width="900" height="900"></button><h4>Moonveil Fairy</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/frostbite.jpg" aria-label="View Frostbite"><img src="images/frostbite.jpg" alt="Frostbite pack preview" loading="lazy" width="900" height="900"></button><h4>Frostbite</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/dryadia.jpg" aria-label="View Dryadia"><img src="images/dryadia.jpg" alt="Dryadia pack preview" loading="lazy" width="900" height="900"></button><h4>Dryadia</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/deepsea.jpg" aria-label="View Deepsea Relics"><img src="images/deepsea.jpg" alt="Deepsea Relics pack preview" loading="lazy" width="900" height="900"></button><h4>Deepsea Relics</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/mariposa.jpg" aria-label="View Mariposa Requiem"><img src="images/mariposa.jpg" alt="Mariposa Requiem pack preview" loading="lazy" width="900" height="900"></button><h4>Mariposa Requiem</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article><article class="card pack"><button class="zoom" data-src="images/biblical.jpg" aria-label="View Biblical Angel"><img src="images/biblical.jpg" alt="Biblical Angel pack preview" loading="lazy" width="900" height="900"></button><h4>Biblical Angel</h4><p class="price">200 <small>per pack</small></p><a class="btn buy" href="#join">Buy</a></article></div></section>
+<section id="join" class="center"><h2>Join the <span>Sanctuary</span></h2>
+<p class="lead">To buy a pack, open a ticket on our Discord with the pack name and your in-game name.</p>
+<code>Server IP: your.server.ip</code><br><br><a class="btn" id="discord" href="https://discord.com">Open Discord</a></section>
+</main>
+<footer>© 2026 Builder Sanctuary. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</footer>
+<dialog id="box"><img alt="Pack preview"></dialog>
+<script>
+const box=document.getElementById('box');
+document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{box.firstElementChild.src=b.dataset.src;box.showModal()});
+box.onclick=()=>box.close();
+</script>
+</body></html>
